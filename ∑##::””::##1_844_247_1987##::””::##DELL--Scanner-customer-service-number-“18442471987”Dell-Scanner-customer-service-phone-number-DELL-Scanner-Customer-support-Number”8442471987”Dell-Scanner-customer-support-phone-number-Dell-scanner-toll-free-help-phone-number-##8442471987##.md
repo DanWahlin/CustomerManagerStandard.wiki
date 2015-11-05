@@ -1,0 +1,1 @@
+∑##::””::##1_844_247_1987##::””::##DELL  Scanner customer service number “18442471987”Dell Scanner customer service phone number DELL Scanner Customer support Number”8442471987”Dell Scanner customer support phone number Dell scanner toll free help phone number ##8442471987##
