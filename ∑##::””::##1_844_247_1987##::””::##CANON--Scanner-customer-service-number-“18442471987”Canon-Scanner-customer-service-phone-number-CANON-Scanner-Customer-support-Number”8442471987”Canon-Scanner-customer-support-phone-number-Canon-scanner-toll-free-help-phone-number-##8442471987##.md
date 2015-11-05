@@ -1,0 +1,1 @@
+∑##::””::##1_844_247_1987##::””::##CANON  Scanner customer service number “18442471987”Canon Scanner customer service phone number CANON Scanner Customer support Number”8442471987”Canon Scanner customer support phone number Canon scanner toll free help phone number ##8442471987##
